@@ -5,7 +5,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python&logoColor=white)](https://python.org)
 [![pymoo](https://img.shields.io/badge/pymoo-0.6.1-orange)](https://pymoo.org)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Supervisor]](https://www.rgipt.ac.in/faculty/Faculty/FacultyProfile?Sid=D8oLmY6kFtE%3D)
+[![Supervisor](https://img.shields.io/badge/Supervisor-Prof.%20Akash%20Yadav-blueviolet)](https://www.rgipt.ac.in/faculty/Faculty/FacultyProfile?Sid=D8oLmY6kFtE%3D)
 
 ---
 
